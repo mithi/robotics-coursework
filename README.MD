@@ -62,6 +62,7 @@
 - EdX: [Robot Development][course42], Angelo Cangelosi, Università degli Studi di Napoli Federico II
 - EdX: [Hello (Real) World with ROS – Robot Operating System][course8], Delft University of Technology
 - Robonine: [Interactive robotic arm course][course45]
+- Autonomics Labs: [Arm Planning Is Not Magic][course46]
 - 💸 [Probabilistic Robotics](http://www.probabilistic-robotics.org/), Sebastian Thrun, Stanford AI Lab
 
 [course1]: https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-2
@@ -102,6 +103,7 @@
 [course43]: https://www.youtube.com/watch?v=CmiJIKxtEOE&list=PLAuiGdPEdw0inlKisMbjDypCbvcb_GBN9
 [course44]: https://rsl.ethz.ch/education-students/lectures/ros.html
 [course45]: https://lab.robonine.com/
+[course46]: https://autonomics-labs.github.io/arm-planning-is-not-magic/
 
 # Hands-on and Blogs
 - [Hugging Face: LeRobot](https://github.com/huggingface/lerobot)
