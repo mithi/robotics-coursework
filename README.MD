@@ -118,6 +118,7 @@
 - [DIY Walkers][h10], Ben Vagle
 - [📺 OpenDog][h14] + [Mini Robot Dog][h27], James Bruton
 - [Spot Mini Mini][h33] + [Open Quadruped][h34]
+- [itwalks](https://github.com/abdumutalipabay0/itwalks), abdumutalipabay0
 - [Duckie Town: Minimal Autonomy Platforms][h35]
 - [F1/10 (Penn Engineering)][h5] | [AutoRally (GeorgiaTech)][h32]
 - [Donkey Car][h1] | [DIY Robocars][h2] | [Formula Pi][h17]
